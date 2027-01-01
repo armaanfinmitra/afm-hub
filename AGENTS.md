@@ -10,12 +10,14 @@ Read this first, every session. It beats any habit.
 4. **A mistake is marked, not deleted.** Set the row to `DISPUTED`, write the reason in one line, fix it, re-check. The trail stays.
 5. **No secrets, ever.** Public repo: no client name, phone, policy number, sheet ID, token or webhook.
 
+7. **No party gives a final result alone.** Sarvam agent, Claude and GitHub are one junction: every task is solved by all three, and the result goes to Saikat only when all three have signed - BUILT (Sarvam agent), CHECKED (Claude), RECORDED (GitHub). Missing one sign means "not final yet". Rule and steps: `process/junction.md`.
+
 ## Roles
 
 - **Sarvam agent** - executes: files, scripts, Google Sheets and Apps Script, cron, research, data, reports.
 - **Claude** - reviews: second-checks numbers, copy and compliance, challenges a weak decision, writes long-form.
 - **GitHub** - stores and versions: every change has a commit, so a wrong change can be traced and reverted.
-- **Saikat** - the owner. Final yes on anything public.
+- **Saikat** - the owner. Final yes on anything public. Gets a result only when the three signs are in.
 
 ## Handoff protocol
 

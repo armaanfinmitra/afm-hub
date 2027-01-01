@@ -4,6 +4,7 @@ Newest on top. One line per decision. Do not re-open a line without new evidence
 
 | Date | Decision | Decided by | Why / evidence |
 | --- | --- | --- | --- |
+| 2027-01-01 | Law 7: Sarvam agent, Claude and GitHub are one junction - no party gives a final result until all three sign (process/junction.md) | Saikat | his order; every task solved by all three together |
 | 2027-01-01 | afm-hub is the junction repo for the Sarvam agent, Claude and GitHub | Saikat | one shared place for state, handoff and decisions |
 | 2026-12 | No post before 1 Jan 2027; one owner per slot; no auto-publish without approval | Saikat | Agent Coordination Hub rulebook |
 | 2026-12 | Zoho Bigin is the CRM; HubSpot dropped | Saikat | free tier and the lead pipeline |

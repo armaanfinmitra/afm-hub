@@ -35,3 +35,9 @@ Verdict is one of: `passed`, or `disputed` with one line of reason.
 
 - `decisions/log.md` has no line that already settles this.
 - If it does and you disagree, bring new evidence; do not just redo it.
+
+## Gate 8 - Three-way sign-off (Law 7)
+
+- The row carries all three signs: BUILT (Sarvam agent), CHECKED (Claude), RECORDED (commit in afm-hub).
+- The checker is not the builder.
+- A row presented as final without all three signs is sent back, not passed.

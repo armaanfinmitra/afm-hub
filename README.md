@@ -36,6 +36,7 @@ Secrets. This repo is public: no client name, phone number, policy number, sheet
 - `decisions/log.md` - decisions and who decided them
 - `checks/qa-gates.md` + `checks/banned-words.txt` - the checker's checklist
 - `process/ownership.md` - who builds, who checks, where it is stored
+- `process/junction.md` - Law 7: the three signs - BUILT, CHECKED, RECORDED
 - `.github/workflows/hub-guard.yml` - automatic scan for secrets and banned wording
 
 ## Setup once
