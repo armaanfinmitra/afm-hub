@@ -1,6 +1,8 @@
-afm-hub inbox update - 2027-01-01
+afm-hub update - 2027-01-01 (P-001 CLOSED)
 
-Sudhu handoff/inbox.md upload korte hobe.
-P-001 row er note e ekhon round 2 er Claude dispute ar round 3 er kotha (teardown note + ledger row + live check) ache.
+Claude round 3 e passed diyechhe. Ekhon:
+- handoff/inbox.md: P-001 ar H-001 row Closed table e (Result + Checked by Claude + date); pending queue te P-002, P-003, P-004.
+- process/teardown-ledger.md: P-001 verdict = passed (round 3).
+- state/current.md: P-001 ar H-001 closed, queue update.
 
-Upload: afm-hub repo -> Add file -> Upload files -> handoff/inbox.md -> Commit.
+Upload: afm-hub repo -> Add file -> Upload files -> ei folder er file gulo drag kore Commit.

@@ -22,13 +22,13 @@ Snapshot only. Change the date line when you change the file.
 
 ## Open / not done
 
-- P-001 (the H-001 fix) is built: the IRDAI-licensed claim is removed on 10 site pages in the zip and the office address is added to disclosures.html; Saikat uploads, then Claude checks.
+- P-001 and H-001 are closed (2027-01-01): the IRDAI-licensed claim is gone from the 11 pages and llms.txt (site repo 8912fac), disclosures.html has the office address, address spelling is "Laxmi Nagar".
 - Address spelling is now one form across the site: "Laxmi Nagar" and "South Dum Dum" (Saikat's call, 2027-01-01); inside the P-001 zip.
 - IRDAI licence number, insurer names and agent code are still not on the site (Saikat has not sent them).
 - Google Business Profile review short link is pending.
 - Library upload to Google Drive (ten subfolders) not done.
 - afm-ops is private and not readable by the Sarvam GitHub app; anything both parties must read goes here in afm-hub. (P-004, blocked on Saikat)
-- The pending queue is in `handoff/inbox.md`: P-001 to P-004.
+- The pending queue is in `handoff/inbox.md`: P-002 and P-004 blocked on Saikat, P-003 open (needs the library files in the chat).
 
 ## Traps already known
 
