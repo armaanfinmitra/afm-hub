@@ -22,7 +22,7 @@ Snapshot only. Change the date line when you change the file.
 
 ## Open / not done
 
-- IRDAI licence number, registered address, lender panel and real rates are not on the site.
+- IRDAI licence number, insurer names and agent code are not on the site; disclosures.html has no address either (the footer and index.html do have it).
 - Google Business Profile review short link is pending.
 - Library upload to Google Drive (ten subfolders) not done.
 - afm-ops is private and not readable by the Sarvam GitHub app; anything both parties must read goes here in afm-hub.
