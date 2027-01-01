@@ -1,7 +1,6 @@
-afm-hub update - 2027-01-01 (P-001 round 3)
+afm-hub inbox update - 2027-01-01
 
-Claude er round 2 dispute: P-001 er teardown note ar ledger row chhilo na (Gate 7).
-Notun file: process/teardowns/2027-01-01-p-001-irdai-claim-fix.md
-Edit: process/teardown-ledger.md (P-001 row), handoff/inbox.md (P-001 row abar "fixed, waiting Claude re-check")
+Sudhu handoff/inbox.md upload korte hobe.
+P-001 row er note e ekhon round 2 er Claude dispute ar round 3 er kotha (teardown note + ledger row + live check) ache.
 
-Upload: afm-hub repo -> Add file -> Upload files -> ei folder er file gulo drag kore Commit.
+Upload: afm-hub repo -> Add file -> Upload files -> handoff/inbox.md -> Commit.
