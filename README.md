@@ -16,6 +16,8 @@ The junction for Armaan FinMitra. Three parties work here on the same business, 
 3. `handoff/inbox.md` - what is open, who owns it, who checks it
 4. `decisions/log.md` - what is already decided; do not re-decide it
 5. `checks/qa-gates.md` - the gates a checker runs
+6. `process/reverse-engineer.md` - Law 6, the rule that starts every task
+7. `process/junction.md` - Law 7, the three-way sign-off
 
 ## How a piece of work moves
 
@@ -36,6 +38,8 @@ Secrets. This repo is public: no client name, phone number, policy number, sheet
 - `decisions/log.md` - decisions and who decided them
 - `checks/qa-gates.md` + `checks/banned-words.txt` - the checker's checklist
 - `process/ownership.md` - who builds, who checks, where it is stored
+- `process/reverse-engineer.md` - Law 6: find the best free example, tear it down, copy it
+- `process/teardown-ledger.md` + `process/teardowns/` - one row and one note per task
 - `process/junction.md` - Law 7: the three signs - BUILT, CHECKED, RECORDED
 - `.github/workflows/hub-guard.yml` - automatic scan for secrets and banned wording
 

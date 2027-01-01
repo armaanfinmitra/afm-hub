@@ -2,13 +2,14 @@
 
 Read this first, every session. It beats any habit.
 
-## Five laws
+## Laws
 
 1. **The hub is the truth.** If it is not in afm-hub, it did not happen. State, handoff and decisions live here, not in a chat window.
 2. **Every change has an owner and a checker.** The one who wrote it is never the one who checks it. One of the other two parties checks.
 3. **Evidence or nothing.** Every claim carries a link, a file path or a number. No invented figure, no "I think".
 4. **A mistake is marked, not deleted.** Set the row to `DISPUTED`, write the reason in one line, fix it, re-check. The trail stays.
 5. **No secrets, ever.** Public repo: no client name, phone, policy number, sheet ID, token or webhook.
+6. **Best first, then reverse-engineer.** Before any work starts, find the best free example of that exact work, take it apart, and copy its proven structure. Rule and steps: `process/reverse-engineer.md`. Note in `process/teardowns/`, row in `process/teardown-ledger.md`. No note, no `done`.
 
 7. **No party gives a final result alone.** Sarvam agent, Claude and GitHub are one junction: every task is solved by all three, and the result goes to Saikat only when all three have signed - BUILT (Sarvam agent), CHECKED (Claude), RECORDED (GitHub). Missing one sign means "not final yet". Rule and steps: `process/junction.md`.
 
@@ -16,7 +17,7 @@ Read this first, every session. It beats any habit.
 
 - **Sarvam agent** - executes: files, scripts, Google Sheets and Apps Script, cron, research, data, reports.
 - **Claude** - reviews: second-checks numbers, copy and compliance, challenges a weak decision, writes long-form.
-- **GitHub** - stores and versions: every change has a commit, so a wrong change can be traced and reverted.
+- **GitHub** - stores and versions: every change has a commit, so a wrong change can be traced and reverted. Also holds the teardown ledger for Law 6.
 - **Saikat** - the owner. Final yes on anything public. Gets a result only when the three signs are in.
 
 ## Handoff protocol

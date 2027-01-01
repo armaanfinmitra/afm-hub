@@ -1,0 +1,10 @@
+afm-hub fix - 2027-01-01 (Law 6 er baki ongsho)
+
+Ki bhul chhilo: Law 7 thik e upload hoyechhe, kintu Law 6 er 5 jaygay ta missing chhilo -
+AGENTS.md e Law 6 line, checks/qa-gates.md e Gate 7, decisions/log.md e Law 6 row,
+README.md ar CLAUDE.md e Law 6/7 er link.
+
+Ei zip e 5 ta file thik kora hoyeche: AGENTS.md, checks/qa-gates.md, decisions/log.md, README.md, CLAUDE.md.
+Baki file gulo (process/*, state/*, handoff/*, .github/*) ager moto i ache, dorkar nei upload korte - tobu ek jaygay sob dilam.
+
+Upload: github.com/armaanfinmitra/afm-hub -> Add file -> Upload files -> Commit.

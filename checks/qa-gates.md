@@ -36,6 +36,13 @@ Verdict is one of: `passed`, or `disputed` with one line of reason.
 - `decisions/log.md` has no line that already settles this.
 - If it does and you disagree, bring new evidence; do not just redo it.
 
+## Gate 7 - Best-first (Law 6)
+
+- The row has a teardown note in `process/teardowns/` and a row in `process/teardown-ledger.md`.
+- The best source is free, real and linked; the checker can open it.
+- Ours is at least as good as that source, side by side.
+- Nothing was copied that we have no right to: client data, a logo, a trademark, a paid asset.
+
 ## Gate 8 - Three-way sign-off (Law 7)
 
 - The row carries all three signs: BUILT (Sarvam agent), CHECKED (Claude), RECORDED (commit in afm-hub).
