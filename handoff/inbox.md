@@ -16,6 +16,7 @@ Taken one at a time, in this order (Law 7, `process/junction.md`). A row leaves 
 | --- | --- | --- | --- | --- | --- | --- |
 | P-002 | Get the Google Business Profile review short link and point the site's review button at it | - | blocked on Saikat | Saikat | Claude | only Saikat's Google account can fetch it |
 | P-003 | Upload the Armaan FinMitra library (10 subfolders plus 00_START_HERE.md) to Google Drive | - | open | Sarvam | Claude | Drive is connected; the library files have to be in the chat first |
+| P-005 | Build the free Mailflare email stack on our own domain: Community edition on Cloudflare Workers Free, Cloudflare Email Routing inbound, Resend free tier outbound | process/teardowns/2027-01-02-mailflare-free-stack.md, ledger row 2027-01-02 | blocked on Saikat | Sarvam | Claude | needs the domain bought and its DNS on Cloudflare; nothing deployed |
 | P-004 | afm-ops is private and the Sarvam GitHub app cannot read it | - | blocked on Saikat | Saikat | - | make afm-ops public, or keep anything both parties must read in afm-hub |
 
 ## Closed
