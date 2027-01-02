@@ -15,7 +15,6 @@ Taken one at a time, in this order (Law 7, `process/junction.md`). A row leaves 
 | ID | What | Evidence | Status | Owner | Checker | Note |
 | --- | --- | --- | --- | --- | --- | --- |
 | P-005 | Build the free Mailflare email stack on our own domain: Community edition on Cloudflare Workers Free, Cloudflare Email Routing inbound, Resend free tier outbound | process/teardowns/2027-01-02-mailflare-free-stack.md, ledger row 2027-01-02 | blocked on Saikat | Sarvam | Claude | needs the domain bought and its DNS on Cloudflare; nothing deployed |
-| P-004 | afm-ops is private and the Sarvam GitHub app cannot read it | - | blocked on Saikat | Saikat | - | make afm-ops public, or keep anything both parties must read in afm-hub |
 
 ## Closed
 
