@@ -45,6 +45,7 @@ Secrets. This repo is public: no client name, phone number, policy number, sheet
 
 ## Setup once
 
+
 1. Create the repo `afm-hub` on GitHub as public.
 2. Upload this folder (Add file -> Upload files, drag the whole folder).
 3. Claude: connect the repo so it can read and commit.
