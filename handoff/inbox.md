@@ -14,7 +14,7 @@ Taken one at a time, in this order (Law 7, `process/junction.md`). A row leaves 
 
 | ID | What | Evidence | Status | Owner | Checker | Note |
 | --- | --- | --- | --- | --- | --- | --- |
-| P-003 | Upload the Armaan FinMitra library (10 subfolders plus 00_START_HERE.md) to Google Drive | - | open | Sarvam | Claude | Drive is connected; the library files have to be in the chat first |
+| P-003 | Saikat | Sarvam | Upload the Armaan FinMitra library (10 subfolders plus 00_START_HERE.md) to Google Drive | Done in Drive: folder "Armaan FinMitra" (drive.google.com/drive/folders/1xhfQYw15DhvAT5383wmlRGBDLb9X1FBG) holds 00_START_HERE.md, Chat_Record_Step_by_Step.docx and 10 subfolders with 72 files (01 8, 02 10, 03 8, 04 4, 05 15, 06 2, 07 3, 08 2, 09 17, 10 3), created 2026-12-30. BUILT Sarvam, RECORDED afm-hub; CHECKED Claude pending. | Claude | 2027-01-02 |
 | P-005 | Build the free Mailflare email stack on our own domain: Community edition on Cloudflare Workers Free, Cloudflare Email Routing inbound, Resend free tier outbound | process/teardowns/2027-01-02-mailflare-free-stack.md, ledger row 2027-01-02 | blocked on Saikat | Sarvam | Claude | needs the domain bought and its DNS on Cloudflare; nothing deployed |
 | P-004 | afm-ops is private and the Sarvam GitHub app cannot read it | - | blocked on Saikat | Saikat | - | make afm-ops public, or keep anything both parties must read in afm-hub |
 
