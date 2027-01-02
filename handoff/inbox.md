@@ -7,6 +7,7 @@ Format is in `handoff/TEMPLATE.md`.
 
 | ID | From | To | What | Evidence | Due | Status | Owner | Checker | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| H-002 | Saikat | Claude | Check Law 8 in AGENTS.md and process/junction.md - one task, three hands, whichever door it comes through | AGENTS.md Law 8, process/junction.md | 2027-01-03 | open | - | Claude | added by Sarvam 2027-01-02 |
 
 ## Pending queue
 
