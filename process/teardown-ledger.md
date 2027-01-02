@@ -7,3 +7,4 @@ A row of `handoff/inbox.md` cannot go to `done` without its ledger row.
 | --- | --- | --- | --- | --- | --- |
 | 2027-01-01 | A shared rulebook rule that every agent obeys | agents.md (open AGENTS.md format, 60k+ projects) | process/reverse-engineer.md | Claude | open |
 | 2027-01-01 | P-001: IRDAI claim removed, office address added, one address spelling | hiklaro.com/care/disclosures and buybestpolicy.com/disclaimer | site repo 8912fac (11 pages + llms.txt) | Claude | passed (round 3) |
+| 2027-01-02 | Mailflare free stack: paid parts removed, zero-rupee email on own domain | github.com/coworkinc/mailflare + cowork.inc/pricing + paulobrien.com review | process/teardowns/2027-01-02-mailflare-free-stack.md (plan only, not deployed) | Claude | open |
