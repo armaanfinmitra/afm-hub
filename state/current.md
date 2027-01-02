@@ -7,7 +7,7 @@ Snapshot only. Change the date line when you change the file.
 
 - Website: armaanfinmitra.github.io - static, GitHub Pages, 17 URLs, sitemap submitted, verified in Search Console (29 Dec 2026).
 - Analytics: GA4 on the site.
-- - SEO stack (checked 2027-01-02): Search Console verified (sitemap 17 URLs, pending), JSON-LD on 17 of 17 pages, robots.txt and llms.txt live, GA4 on 14 of 17 pages, Microsoft Clarity on 17 of 17 pages, Bing Webmaster Tools verified (sitemap Success, Site Scan 0 errors), IndexNow key file live. Keyword Planner not set up (P-006).
+- SEO stack (checked 2027-01-02): Search Console verified (sitemap 17 URLs, pending), JSON-LD on 17 of 17 pages, robots.txt and llms.txt live, GA4 on 14 of 17 pages, Microsoft Clarity on 17 of 17 pages, Bing Webmaster Tools verified (sitemap Success, Site Scan 0 errors), IndexNow key file live. Keyword Planner not set up (P-006).
 - Lead form: `lead-form.html` is the working form.
 - Leads: one Google Form for all leads, one lead sheet, one tab (`Form Responses 2`, to become `Leads` with four extra columns).
 - CRM: Zoho Bigin, sub-pipeline "Insurance & Loans", New Lead -> Renewal Due.
