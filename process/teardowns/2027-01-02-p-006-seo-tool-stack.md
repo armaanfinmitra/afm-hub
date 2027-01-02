@@ -6,7 +6,7 @@
 
 **Teardown:**
 - Skeleton: 10 jobs -> 10 free tools; the same mapping, each marked LIVE, READY (no signup) or TODO.
-- Numbers (checked 2 Jan 2027): 17 pages; sitemap.xml 17 URLs, submitted 29 Dec 2026 09:47 UTC, Search Console pending, Bing Success 0 errors 0 warnings; December 2026 = 0 clicks, 13 impressions (query rows sum), best position 8.5; GA4 G-3XEH3ZEG7V on 14 of 17 pages; JSON-LD on 17 of 17 (FAQPage 10, Service 8, BreadcrumbList 15, InsuranceAgency 1, ItemList 1); Lighthouse mobile performance 99, SEO 100 (site-health, 1 Jan 2027); Bing Site Scan 20 pages, 0 errors, 0 warnings.
+- Numbers (checked 2 Jan 2027): 17 pages; sitemap.xml 17 URLs, submitted 29 Dec 2026 09:47 UTC, Search Console pending, Bing Success 0 errors 0 warnings; December 2026 = 0 clicks, 13 impressions (query rows sum), best position 8.5; GA4 G-3XEH3ZEG7V on 14 of 17 pages; JSON-LD on 17 of 17 (FAQPage 10, Service 9, BreadcrumbList 15, InsuranceAgency 9, ItemList 1); Lighthouse mobile performance 99, SEO 100 (site-health, 1 Jan 2027); Bing Site Scan 20 pages, 0 errors, 0 warnings.
 - Done on 2 Jan 2027: Microsoft Clarity tracking code on 17 of 17 pages (project 102o706kpbp, site commit 6d783fc, Pages build 11:22 UTC); IndexNow key file 401f53416cb34c2aaed1b29ca74b686d.txt at the site root (commit 03bcb8f); 17 URLs submitted in Bing URL Submission.
 - What carries the quality: one row per job with the one free tool that does it, and each setup step written to be finished in one sitting.
 - Look: one self-contained HTML page, phone-readable, with the paste-ready snippet.
